@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/subhamas/subhamas/main/fff9425e-18c0-401b-b1d1-83657c7e11d1.png" width="100%" alt="Subham's developer banner" />
+</p>
+
 # Hey, I'm Subham 👋
 
 ### Full-Stack Developer
