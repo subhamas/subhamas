@@ -4,7 +4,7 @@
 
 I build modern web experiences and full-stack applications with a focus on clean interfaces, thoughtful interactions, and reliable backend systems.
 
-- 🎓 MCA student, graduating in 2026
+- 🎓 MCA student, graduated in 2026
 - 💻 Working across frontend, backend, and database development
 - 🌱 Currently exploring advanced web experiences, 3D interfaces, and scalable application architecture
 - 📍 India
